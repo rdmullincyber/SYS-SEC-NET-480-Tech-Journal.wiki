@@ -4,3 +4,4 @@ This wiki is going to be used for not only my documentation for the lab, but als
 
 # Tech Journal
 * [[SYS-480]]
+* [[SYS-480 Weekly Reflections]]
