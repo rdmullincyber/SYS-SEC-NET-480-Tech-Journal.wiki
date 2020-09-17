@@ -18,3 +18,4 @@ Below is a link to my Milestone 1 Demo, showing off all that I needed to do show
 * Contains the config.boot file
 
 
+* [[Milestone 1 - Tech Journal]]
