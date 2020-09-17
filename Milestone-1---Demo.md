@@ -17,5 +17,6 @@ Below is a link to my Milestone 1 Demo, showing off all that I needed to do show
 [VYOS1](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/tree/master/Sec480/VYOS)
 * Contains the config.boot file
 
+#Link to this weeks Tech Journal:
 
 * [[Milestone 1 - Tech Journal]]
