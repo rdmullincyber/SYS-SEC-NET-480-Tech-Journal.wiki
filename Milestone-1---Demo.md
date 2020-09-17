@@ -1,6 +1,6 @@
 # Milestone 1 - Demo
 
-# Below is a link to my Milestone 1 Demo, showing off all that I needed to do show completion, simply click the image below and it will take you to my video on YouTube:
+Below is a link to my Milestone 1 Demo, showing off all that I needed to do show completion, simply click the image below and it will take you to my video on YouTube:
 
 [![](http://img.youtube.com/vi/2n-0Lru3WV8/0.jpg)](http://www.youtube.com/watch?v=2n-0Lru3WV8 "")
 
