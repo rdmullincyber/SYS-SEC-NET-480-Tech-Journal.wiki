@@ -19,4 +19,4 @@ Below is a link to my Milestone 1 Demo, showing off all that I needed to do show
 
 #Link to this weeks Tech Journal:
 
-* [[Milestone 1 - Tech Journal]]
+* [[Milestone 1  Tech Journal]]
