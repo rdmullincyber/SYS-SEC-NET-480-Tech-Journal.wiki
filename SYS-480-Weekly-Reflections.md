@@ -1,1 +1,6 @@
 # SYS-480 Weekly Reflections
+
+This is the landing page for all of my various Milestone Tech Journals, if you are looking for the Demos/Deliverables, look for the Tech Journal page on the side.
+
+# Milestone 1 - Hypervisor Setup
+* [[Milestone 1 - Tech Journal]]
