@@ -86,7 +86,15 @@ Now at this point, we can begin to assign interfaces, default gateways, DNS and 
 
 **set service dns forwarding system**
 
-Make sure once all of this is done, you **commit** and then **save**, all of the configurations done here are based on the network assignments given to me.
+### Hostname
+
+**set system host-name <hostname>**
+
+Make sure once all of this is done, you **commit** and then **save**, all of the configurations done here are based on the network assignments given to me. The VYOS box is now complete
+
+To make the xubuntu box, you follow most of the steps for making the VYOS box, but choosing the xubuntu ISO instead of the VYOS ISO. Also, we will need to adjust the Virtual Hardware a bit differently too. 3072 MB memory, Two thin provisioned 16 GB Hard Disks, base VM Network for the adapter and choose the xubuntu for CD/DVD Media. Once this has been done, boot up the xubuntu box, and go through the installation process. 
+
+Once this process has been completed, use **sudo apt-get install git** and then clone the 480 share by doing **git clone https://github.com/gmcyber/480share**. Once you have the folder, ** cd 480share/** and then do **less ubuntu-sealer.sh**, with this you should be able to sudo and then do **chmod +x ubuntu-sealer.sh** so you can run the script by doing **./ubuntu-sealer.sh**. After this process is done, you can remove the folder by using *rm -rf**. You can now turn off the box, and go back into the settings of the VM and create a snapshot. Once that is done, you can CD/DVD iso and change the Network adapter to the WAN. Finally, you can go back into the VM and adjust the network interface to your needed assignments by using the GUI. Once done you should be able to fully connect to the internet, making this assignment complete.
  
 # Link to Milestone 1 Demo:
 [[Milestone 1   Demo]]
