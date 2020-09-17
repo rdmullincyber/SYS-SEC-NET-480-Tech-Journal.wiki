@@ -52,6 +52,32 @@ Now that this is done, go into **configure** and begin deleting the interface's 
 
 Now at this point, we can begin to assign interfaces, default gateways, DNS and Hostname information for your VYOS box. Additionally, you will need to make a NAT source rule in order to have the ubuntu box to communicate with the internet.
 
+### Default Gateway
 
+**set protocols static route 0.0.0.0/0 next-hop 192.168.3.250**
+
+### Network Interface
+
+**delete interfaces ethernet eth0 address dhcp**
+**set interfaces ethernet eth0 address 192.168.3.55/24**
+**set interfaces ethernet eth1 address 10.0.17.2/24**
+
+### Nat Rules
+
+**set nat source rule 10**
+**set nat source rule 10 description "NAT to Cyber"**
+**set nat source rule 10 outbound-interface eth0**
+**set nat source rule 10 source address 10.0.17.0/24**
+**set nat source rule 10 translation address masquerade**
+
+### DNS
+
+**set system name-server 192.168.4.5**
+**set service dns forwarding allow-from 10.0.17.0/24**
+**set service dns forwarding listen-address 10.0.17.2**
+**set service dns forwarding system**
+
+Make sure once all of this is done, you **commit** and then **save**, all of the configurations done here are based on the network assignments given to me.
+ 
 # Link to Milestone 1 Demo:
 [[Milestone 1   Demo]]
