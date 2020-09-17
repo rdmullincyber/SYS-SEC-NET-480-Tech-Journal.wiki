@@ -48,6 +48,10 @@ I can now go into the process of booting up the VYOS box. All we needed to do to
 
 Open up your VM, log into VYOS and now its time to configure this for cloning purposes. Everything should be correctly interfaced already, but if you need to make sure you **show interface** either in the normal VYOS menu or in the **configure** menu. Now we need to install the image, just use the command **install image** and go through the standard configurations. Once this process is done, reboot your system. 
 
+Now that this is done, go into **configure** and begin deleting the interface's hw-id, by doing **delete interfaces ethernet ethX hw-id** where X is the number for your said interface. With that done, for your eth0, set up DHCP by doing the **set interfaces ethernet eth0 dhcp**. It is time to **commit** and then **save**, and with that, you can now take a snapshot of your system, right click your VM in your Virtual Machines tab and click take a snapshot.
+
+Now at this point, we can begin to assign interfaces, default gateways, DNS and Hostname information for your VYOS box. Additionally, you will need to make a NAT source rule in order to have the ubuntu box to communicate with the internet.
+
 
 # Link to Milestone 1 Demo:
 [[Milestone 1   Demo]]
