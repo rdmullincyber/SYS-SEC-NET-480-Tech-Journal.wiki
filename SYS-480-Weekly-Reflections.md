@@ -5,3 +5,4 @@ This is the landing page for all of my various Milestone Tech Journals, if you a
 # Milestone 1 - Hypervisor Setup
 * [[Milestone 1  Tech Journal]]
 * [[Milestone 3.1  Tech Journal]]
+* [[Milestone 3.2  Tech Journal]]
