@@ -1,4 +1,4 @@
-# Milestone 3.1 - Demo
+# Milestone 3.2 - Demo
 
 Below is a link to my Milestone 3.2 Demo, showing off all that I needed to do show completion, simply click the image below and it will take you to my video on YouTube:
 
