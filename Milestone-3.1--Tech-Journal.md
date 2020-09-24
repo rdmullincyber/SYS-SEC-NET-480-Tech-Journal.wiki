@@ -144,7 +144,11 @@ At this point I believe I am done with all of my DNS stuff, I began to work on R
 
 With this part done, I now need to change all mentions of DNS on my webserver, xubuntu and my firewall to point to 10.0.17.4. With xubuntu as well, I need to list ryan.local as the search domain. My vyos firewall simply just gained another listener to get it to work, and I used the IP GUI on windows server to fix the DNS.
 
-I am now done with everything needed for this lab, or at least I thought.
+I am now done with everything needed for this lab, 
+
+### 09/23/20
+
+or at least I thought.
 
 I realized I needed to add a new local user under the admin group, so I repeated the command I used earlier, not realizing that I couldn't do that once I changed the server to a DC. I needed to do something different to get the new user. I could still use this to get a new user:
 
