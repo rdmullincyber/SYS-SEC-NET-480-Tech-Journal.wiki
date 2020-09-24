@@ -16,9 +16,9 @@ Once good, I opened up command prompt and did the sconfig command to configure t
 
 When the updates were done, I decided to go ahead and make a new local user account in powershell. To do this I used this command. 
 
-** $Password = Read-Host -AsSecureString **
+**$Password = Read-Host -AsSecureString**
 
-** New-LocalUser "Deployer" -Password $password -FullName "Deployer" -Description "Deployer" **
+**New-LocalUser "Deployer" -Password $password -FullName "Deployer" -Description "Deployer"**
 
 ** Add-LocalGroupMember -Group "Administators" -Member "Deployer" **
 
