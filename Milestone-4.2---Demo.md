@@ -4,7 +4,7 @@ Below is a link to my Milestone 4.2 Demo, showing off all that I needed to do sh
 
 [![](http://img.youtube.com/vi/G6u78ilwp80/0.jpg)](http://www.youtube.com/watch?v=G6u78ilwp80 "")
 
-# Within the Demo I...:
+# Within this section I...:
 
 * Showcased that I was able to install PowerShell onto an ubuntu box
 * To do this I needed to learn about and how to use the SNAP command
