@@ -4,7 +4,7 @@ Below is a link to my Milestone 4.1 Demo, showing off all that I needed to do sh
 
 [![](http://img.youtube.com/vi/zVliy3cTVjw/0.jpg)](http://www.youtube.com/watch?v=zVliy3cTVjw "")
 
-# Within the Demo I...:
+# Within this section I...:
 
 * Showcased that I was able to create a Centos box
 * The Centos box had a base snapshot to be used later in the lab
