@@ -83,16 +83,27 @@ After using this command, the new vm should pop up in our BASE-VMS folder on vce
 To do this, I ended up creating a script, it looked something like this:
 
 **$basevm = Get-VM -Name "$basevmq"**
+
 **$snapshotq = Read-Host -Prompt 'Which snapshot would you like to use'**
+
 **$snapshot = Get-Snapshot -VM $basevm -Name "$snapshotq"**
+
 **$vmhostq = Read-Host -Prompt 'What is your VMhost name'**
+
 **$vmhost = Get-VMHost -Name "$vmhostq"**
+
 **$dstoreq = Read-Host -Prompt 'What is your dstore name'**
+
 **$dstore = Get-Datastore -Name "$dstoreq"**
+
 **$folderq = Read-Host -Prompt 'What is your folder name'**
+
 **$folder = Get-Folder -Name "$folderq"**
+
 **$newvmq = Read-Host -Prompt 'what do you want to name your new vm'**
+
 **$newvm = New-VM -Name "$newvmq" -VM $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore -Location $folder**
+
 **Write-Host "Complete"$basevmq = Read-Host -Prompt 'Which VM would you like to use'**
 
 I will upload the script as well, but it went through all of the prompts I did above, but all you have to do is type in the information and not the whole command, I dod need to have my ESXi right next to me to get the right names so it can definitely be better but it worked for right now. After that I followed the rest of the things I needed to do such as cloning the links and make a regular base, and then deleting the cloned links. Once done I made sure to run:
