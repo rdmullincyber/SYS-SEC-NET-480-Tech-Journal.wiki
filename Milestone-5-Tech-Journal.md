@@ -31,6 +31,6 @@ If (-not $?) {
 
 Essentially, what this does is if you were to input something incorrectly, it would instantly exit out of the script so you wouldn’t have to go through the rest of the script with wrong information. Next, I added a separate **Get-VM** instance before asking what VM you would want to use. This **Get-VM** instance uses **Select-Object -Property Name,Notes,VMHost,Guest**, this cleans up the listing a bit to make it easier to read to type out which VM you would like to use. Next, I added a new query:
 
-** $question = Read-Host - Prompt “Would you like to create a Full or Linked Clone? (F or L)**
+**$question = Read-Host - Prompt “Would you like to create a Full or Linked Clone? (F or L)**
 
 This is used so you can signify if you want to make a full or linked clone. The linked clone section is the same as it was last time. However, the full clone still creates a linked clone, but adds .tmp after whatever you decide to name it. This is used so when we create a full clone off of the linked clone, we can delete the .tmp linked clone. Once I did this, I test the script and everything worked! If you want more information in regards to the script, I covered it extensively last week, when I initially created this. Or check it out at the bottom of the page. Once I was done with that, I am done with this milestone.
