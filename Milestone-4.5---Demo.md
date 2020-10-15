@@ -4,6 +4,9 @@ Below is a link to my Milestone 4.5 Demo, showing off all that I needed to do sh
 
 [![](http://img.youtube.com/vi/dC9xOzWBRys/0.jpg)](http://www.youtube.com/watch?v=dC9xOzWBRys "")
 
+All captured images in Fog:
+[[https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Fog.PNG]]
+
 # Within this Section I...:
 
 * Created a new linked-clone of our baseline VMs to use a image captures
