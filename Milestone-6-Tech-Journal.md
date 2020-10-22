@@ -267,6 +267,45 @@ getIP -vmname2 fw-blue15
 
 Past the connection part, all of my functions have been listed! And with that, the lab is done!
 
+Link to scripts:
+[virtual switch function](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/function%20createSwitch.ps1)
+* Contains my function used to create virtual switch
+
+[New Cloner](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/connector1a.ps1)
+* Contains my remade cloner script which uses json data fields
+
+[JSON](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/cloner.json)
+* Contains the JSON data fields
+
+[Utility Script](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/utility.ps1)
+* Contains the new utility script
+
+[ansible config](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/anisble.cfg)
+* Contains ansible config
+
+[Ansible Provision 1](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/ansible_provision.txt)
+* Provision to configure my VYOS
+
+[Ansible Provision 2](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/ansible_provision_2.txt)
+* Provision to add DHCP to my vyos box
+
+[Ansible Provision 1](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/vyos-config.yml)
+* Playbook for VYOS
+
+[Ansible Provision 2](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/vyos-config-2.yml)
+* Playbook for VYOS DHCP
+
+[Jinja 1](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/config.sh.j2)
+* Jinja script for VYOS
+
+[Jinja 2](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/config2.sh.j2)
+* Jinja script for VYOS DHCP
+
+[IP Function](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/function%20getIP.ps1)
+* Function for grabbing a VM IP
+
+[Network Set function](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%206/function%20setNetwork.ps1)
+* Function for setting a network
 
 
 
