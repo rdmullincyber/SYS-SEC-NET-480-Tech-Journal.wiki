@@ -427,3 +427,25 @@ anisble-playbook -i ansible_provision_6.txt ubuntu_networking.yml
 ```
 
 This ran fine, mostly. The main issue I ran in here was with the jinja file, to apply our netplan changes. Not for any good reason sadly, I simply just kept messing up small details within the netplan, whether it be improper indentation of the netplann or me forgetting the ens160:, this took me a bit. However, once I found it out, it worked like a charm, and with that, the lab was complete.
+
+# Link to files:
+
+[Provision 3/ Centos SSH push](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/ansible_provision_3.txt)
+
+[Centos-SSH playbook](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/centos-ssh.yml)
+
+[Provision 4/ Centos Networking](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/ansible_provision_4.txt)
+
+[Centos-Networking playbook](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/centos-networking.yml)
+
+[Centos-Networking Jinja](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/files/centos/ifcfg-script.j2)
+
+[Provision 5/ Ubuntu SSH](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/ansible_provision_5.txt)
+
+[Ubuntu-ssh playbook](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/ubuntu-ssh.yml)
+
+[Provision 6/ Ubuntu Networking](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/ansible_provision_6.txt)
+
+[Ubuntu-Networking playbook](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/ubuntu-networking.yml)
+
+[Ubuntu-Networking Jinja](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/files/ubuntu/ifcfg-script.j2)
