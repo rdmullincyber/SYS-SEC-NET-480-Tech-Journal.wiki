@@ -22,7 +22,7 @@ Below is a link to my Milestone 7.1 and 7.2 Demos, showing off all that I needed
 
 * [[Milestone 7 Tech Journal]]
 
-# Link to scripts:
+# Link to files:
 
 [Provision 3/ Centos SSH push](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%207/ansible/ansible_provision_3.txt)
 
