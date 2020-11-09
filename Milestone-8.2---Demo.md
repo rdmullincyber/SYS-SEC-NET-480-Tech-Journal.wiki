@@ -1,6 +1,6 @@
 # Milestone 8.2 - Demo
 
-Below is a link to my Milestone 8.1 Demo, showing off all that I needed to do show completion, simply click the image below and it will take you to my video on YouTube:
+Below is a link to my Milestone 8.2 Demo, showing off all that I needed to do show completion, simply click the image below and it will take you to my video on YouTube:
 
 [![](http://img.youtube.com/vi/oRQrHFbvJ8Y/0.jpg)](http://www.youtube.com/watch?v=oRQrHFbvJ8Y "")
 
