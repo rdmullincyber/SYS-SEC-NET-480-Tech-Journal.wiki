@@ -573,3 +573,34 @@ Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
 
 To test this, on my Ubuntu box I booted up Remina once more, set up a connection to be at my workstation boxes, but this time using the Administrator@blue15 information, which worked! With that this lab was complete!
 
+# Link to files:
+
+[MAC Function](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/function%20getMAC%7B.ps1)
+
+[Provision_8(Provision for Static Map)](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/ansible_provision_8.txt)
+
+[Provision_9(Provision for everything else)](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/ansible_provision_9.txt)
+
+[create-ou.yml](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/create-ou.yml)
+
+[Creating windows domain](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/windows-domain.yml)
+
+[Joining domain](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/windows-join-domain.yml)
+
+[Changing Static Map to Static IP](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/windows-networking.yml)
+
+[Changing Static Map to Static IP (VanHalen)](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/windows-networking-fs.yml)
+
+[Workstation Chocolatey](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/workstation-choco.yml)
+
+[Workstation Join Domain](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/workstation-join-domain.yml)
+
+[Workstation Power](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/workstation-power.yml)
+
+[Workstation RDP](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/workstation-rdp.yml)
+
+[OU Jinja](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/files/windows/create-ou.ps1.j2)
+
+[dhcp to static Jinja](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/files/windows/dhcp-to-static.ps1.j2)
+
+[RDP Jinja](https://github.com/rdmullincyber/SYS-SEC-NET-480-Tech-Journal/blob/master/Sec480/Milestone%208/ansible/files/windows/rdp.ps1.j2)
