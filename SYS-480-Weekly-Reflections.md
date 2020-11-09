@@ -15,3 +15,5 @@ This is the landing page for all of my various Milestone Tech Journals, if you a
 * [[Milestone 6 Tech Journal]]
 # Milestone 7
 * [[Milestone 7 Tech Journal]]
+# Milestone 8
+* [[Milestone 8 Tech Journal]]
