@@ -1,8 +1,8 @@
-#Milestone 8: BLUE15.LOCAL
+# Milestone 8: BLUE15.LOCAL
 
 This is gonna be a big one, so lets get right into it
 
-##8.1
+## 8.1
 
 The first thing I needed to do was create a Baseline image for the Microsoft Server 2019 core. To do this, I took the ISO from the foster-synology share folder, and from there followed the usual steps to get a VM up and running. I didn’t know exactly what to give for this, so I ended up giving it the same amount of specs as the Server 2019 GUI had. 2 40GB HDD and 4gb of memory. I also at this time set my CD drive to the core ISO and had the network adapter set up to VM Network. Once done, I boot up the server and began to sysprep it.
 
@@ -284,7 +284,7 @@ Last part of this section, I needed to use ansible to make my core into an actua
 
 This just took a while due to the waiting involved in this, I didn't really encounter any error here either, just tested my patience. Anyway when it was done, I SSHd into the box, but using domain credentials this time (**ssh Deployer@blue15@10.0.5.5**)  and then ran the whoami and hostname commands to see if it would list me under my domain which it did! With that 8.1 is complete!
 
-##8.2
+## 8.2
 
 For this section I needed to create OU’s which is not that hard of a task at all. Still using the same provision, I needed to create a new Playbook again. This one being very straightforward and to the point though, as I couldn't find any information on how to do this strictly within the playbook, I just point to a new Jinja file that would create the OU’s for me. 
 
@@ -318,7 +318,7 @@ New-ADOrganizationalUnit -Name "Servers" -Path "OU=Computers,OU=blue15,DC=blue15
 New-ADOrganizationalUnit -Name "Workstations" -Path "OU=Computers,OU=blue15,DC=blue15,DC=local"
 ```
 
-#Milestone 8.3
+## Milestone 8.3
 
 For this milestone, I needed to deploy the File Server vanhalen. This server is a Linked Clone off the Windows Server 2019 GUI that I have had a Base snapshot for while now. I run through the clone script much like all the other times to get this set up correctly to be on the Blue15 network.
 
@@ -438,7 +438,8 @@ Did the verification checks again via SSHing into the box and running ipconfig a
 ```
 
 This took a while to get correctly as I am generally unfamiliar with ansible, but after some research it actually worked pretty quickly! Only real issues here come from spelling errors, but once I ironed that out everything seemed to have worked fine! To verify this was working, I SSHd into my Domain Controller and ran the command **Get-ADComputer** which shows off all of the computers joined to the domain, where you can see Vanhalen just fine! Not only that, but I was able to ssh into Vanhalen using a Domain Admin account, **SSH Deployer@blue15@10.0.5.6** and it worked! I ran a whoami and a hostname just to make sure, with that another section was down.
-##8.4
+
+## 8.4
 
 This one ultimately ended up not being the worst. I needed to sysprep another VM though this time, and one I have never done before, at least I thought. It ended up being Windows LTSC, which is just another windows box. Saving some time here, if you go back up to the sysprep information for the Server Core, I did the same exact setup here, with the exception of the sconfig section as you can not do it with these boxes. Everything else though was almost 1:1, so that was pretty awesome and saved a lot of time! This includes the base snapshot process as well.
 
@@ -524,7 +525,7 @@ Running this playbook went well and took no time at all! To verify it worked, I 
 
 It ran perfectly the first time, just took a very long time as this was a lot to download between the two machines. To verify that this worked, I needed to reboot both of my boxes and then SSH back into them in order for me to run a command that will list out all of the packages downloaded by chocolatey, **choco list --localonly**. It showed everything and with that, another section was done.
 
-##8.5
+## 8.5
 
 Last section, gotta end off strong. Both workstations needed to get a change in their powerstate from balanced to be high performance. This was done so I believe within ESXi, it would always show off their IP addresses as they would never end up going to sleep. Anyway, the playbook for this was very short and to the point. Literally just changing the power plan to high performance, nothing else to it.
 
