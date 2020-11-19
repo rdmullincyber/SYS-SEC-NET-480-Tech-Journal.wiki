@@ -118,4 +118,4 @@ Also, speaking of port 80, remember the security group commands earlier? I ran i
 
 # Link to this weeks Tech Journal:
 
-* [[Milestone 10 Tech Journal]]
+* [[Milestone 10 Demo]]
