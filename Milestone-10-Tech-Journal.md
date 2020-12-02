@@ -116,6 +116,6 @@ This playbook targets all the hosts in the inventory, I did this as there was on
 
 Also, speaking of port 80, remember the security group commands earlier? I ran it again, this time for **port 80**. I then installed curl on my xubuntu box and ran it against my domain name to test for nginx and it worked! With that, the lab was complete.
 
-# Link to this weeks Tech Journal:
+# Link to this weeks Demo:
 
 * [[Milestone 10 Demo]]
