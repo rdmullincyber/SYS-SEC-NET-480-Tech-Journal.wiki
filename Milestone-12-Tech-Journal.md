@@ -57,9 +57,65 @@ docker container run --detach --tty --interative --name wp1 --network 480-wordpr
 
 Both commands ran just fine for me, and upon completion, I browsed to super15 once more and then I was able to go through my wordpress installation! With this done, I am going to be moving on from this once more, by deleting all my containers and pruning the docker system.
 
-I am doing this because I am going to be creating a docker compose file, which will automate all of this for me.
+I am doing this because I am going to be creating a docker compose file, which will automate all of this for me. My super15-mount from last time is still in tact so all I needed to do was make a docker compose file, that looks like this.
 
+```YAML
+version: '3.8'
 
+services:
+  db:
+    image: mysql:5.7
+    volumes:
+     - mysql-data:/var/lib/mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: somewordpress
+      MYSQL_DATABASE: wordpress
+      MYSQL_USER: wordpress
+      MYSQL_PASSWORD: somewordpress
+  wordpress:
+    depends_on:
+     - db
+    image: wordpress:latest
+    ports:
+     - "80:80"
+    restart: unless-stopped
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: somewordpress
+      WORDPRESS_DB_NAME: wordpress
+volumes:
+    mysql-data: {}
+```
+
+In this docker compose file, we are making two containers that are defined under services, that being db and wordpress. Under db, we define what version of mysql we are using, 5.7 and the volume folder that will be binded to our xubuntu box and the container. After that I have restart up only if stopped, this is because of some errors I faced earlier. After that, its the same environment variables from earlier. With the wordpress box, we are defining that this depends on db, what ports it will run on and for it to use the latest version of wordpress, with the rest being essentially the same, but with wordpress variables.
+
+After this, all I need to do is check that the compose file is present within my super15 box, and then run **docker-compose -f docker-compose.yml up -d** to run the compose file and create the containers. However, I encountered a lot of issues here. The issue was that when I made some mistakes when I first ran the file, I could not connect to the database and kept un trying to remove and prune for a while. The issue lied in the fact that because of the volumes remaining, the issues would still be there unless I pruned the volumes. When I figured that out, I was able to run the compose file just fine and complete the WordPress installation as well. Its funny, because the next part of this lab, involves the volumes! We need to check out the volumes by running **docker volume ls** and then once we have verified that it is present, we stopped the docker containers and pruned the system but keeping the volumes. Now when we ran the compose file again to bring up the containers, our data was still present because of the volumes!
+
+With this done, I made a new folder on my super15 server called bind mount, and within this, I made an index.html that listed my hostname and my server name. I did this so when I made a new container that runs apache, I bounded the volume to be at this bind mount folder. This theoretically should make it so whenever I make a change on my super15 server, it will change the container as well! The command to do this was:
+
+```Bash
+docker container run --detach --name apache1 --publish 80:80 -v $(pwd)/bind-mount:/usr/local/apache2/htdocs/ httpd
+```
+
+This created a apache container that was linked to my bind-mount folder and could access the index.html page I made. I tested this via web browser, and once I saw it work, I changed the index.html folder to include some additonal text. Once that was done, I checked the page via web browser, within my container and on super15 and the change went through!
+
+For the last part of this milestone, I needed to do this again, this time with an nginx container and using docker compose. The compose file looked like this:
+
+```YAML
+version: '3.8'
+
+services:
+  nginx:
+    image: nginx
+    ports:
+      - 8000:80
+    volumes:
+      - /home/ryan/bind-mount:/usr/share/nginx/html
+```
+
+The only things of note here is that the ports I am using is 8000 and my volumes is bound to my bind-mount once again. I tested the page yet again and it worked! Finishing the lab.
 
 # Link to this weeks Demo:
 
