@@ -84,3 +84,5 @@ Next, for the wordpress service **docker service create --name wordpress --netwo
 
 From running the docker service for wordpress and for wordpress_db, I found out that my ec2-50-19-56-52.compute-1.amazonaws.com is running wordpress while ec2-3-95-252-10.compute-1.amazonaws.com is running the database, my swarm 2 and 1 respectively, leaving swarm 3, ec2-3-90-26-101.compute-1.amazonaws.com with nothing right now. Nevertheless, I will browse to my wordpress server via swarm2 and go through the initialization.Since I set it up to work via my Desktop, I browsed to ec2-50-19-56-52.compute-1.amazonaws.com and it worked! I created a name, password and then made a new test post. Once done with that, I am testing the capabilities of swarm, I am going to use swarm 3’s DNS to try and view the wordpress page, and what a surprise, it did! This is largely due to a routing mesh between the swarm, meaning I can use any of the swarm instances to browse to my page. With this,I recorded my deliverables and I am done with this milestone and class. 
 
+# Link to Milestone 13 Demo:
+[[Milestone 13 Demo]]
