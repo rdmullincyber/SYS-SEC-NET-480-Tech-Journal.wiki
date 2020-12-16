@@ -1,4 +1,4 @@
-#Milestone 13 - Swarm on AWS
+# Milestone 13 - Swarm on AWS
 
 Time for the last milestone! This week we are covering Overlay Networking. It gives us the ability to scale out our Docker Network across multiple servers. To start this, we need to mess around with AWS first. We need to clean it up first in order to add new hosts.
 
